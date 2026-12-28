@@ -15,3 +15,20 @@
 | references/world.md | 提供七天日程、角色设定及可连贯展开的事件样例。 |
 | references/save.md | 定义 Markdown 存档格式、写入时点、记忆归属和恢复规则。 |
 | references/news.md | 提供 Dot 定时采集任务指令、新闻格式及对话接入规则。 |
+
+
+### 多语言存档与每日场景准备
+
+- 提交：4ca60c9de9c09201ef6fdd6180867ee117a66d34
+- 提交说明：完善生活口语技能的多语言存档与场景准备
+- 修改内容：补齐角色人格与记忆、Dot 和 Muse 日前准备、三种主存档位置、Google Drive 文件夹初始化、按语言建档和备份后恢复世界初始状态。通过世界标识与开局编号匹配准备资料。
+- 验证：通过 Skill 格式检查和 Git 差异检查。前序已核对 Markdown 引用、七天日程、周五采购与 Codex Skill 识别，并通过 Google Drive 元数据确认英语世界的三份原始 Markdown。
+- 待验证：Dot 和 Muse 尚未配置定时任务，ChatGPT Space 的持续写入和实际存档重开尚未实测。
+
+| 文件 | 作用 |
+| --- | --- |
+| README.md | 说明角色属性、机器人选择、主存档位置和多语言世界的使用方式。 |
+| SKILL.md | 定义场景准备加载、新建网盘文件夹、多语言建档和重开入口。 |
+| references/news.md | 提供 Dot 或 Muse 共用的任务说明，以及新闻和场景准备格式。 |
+| references/save.md | 定义主存档、开局编号、版本匹配、备份和恢复规则。 |
+| references/world.md | 明确初始角色的人格和记忆来源，保留完整周程。 |
